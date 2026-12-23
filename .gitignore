@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OS / editor junk
+.DS_Store
+.venv/
+dist/
+.idea/
+.vscode/
+*.swp
+
+# Never commit: secrets and local state
+.credentials.yaml
+*.credentials.yaml
+.env
+.env.*
+state/
+*.local.json

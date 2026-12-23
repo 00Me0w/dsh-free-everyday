@@ -1,0 +1,59 @@
+{
+  "name": "dsh-free-everyday",
+  "version": "0.8.3",
+  "private": true,
+  "type": "module",
+  "description": "Everyday-free model channels for DeepSeek Harness: registers one provider that fronts several free-tier OpenAI-compatible gateways, tags each model with its channel, shows remaining quota, and counts local usage.",
+  "author": "猫 · DeepSeek-V4.1-Flash-1017 · DeepSeek-V4-Pro-0813",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/00Me0w/dsh-free-everyday.git"
+  },
+  "bugs": {
+    "url": "https://github.com/00Me0w/dsh-free-everyday/issues"
+  },
+  "homepage": "https://github.com/00Me0w/dsh-free-everyday#readme",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "llm",
+    "free-tier",
+    "openrouter",
+    "modelscope",
+    "gemini",
+    "cloudflare-workers-ai",
+    "zhipu"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  }
+}

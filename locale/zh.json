@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "每日免费模型",
+    "description": "一个聚合 provider，背后是多家免费渠道（OpenRouter / Gemini / Cloudflare / 智谱）。每个模型标注所属渠道，能查官方余额的显示余额，其余显示本机调用次数。",
+    "detail": "docs/DETAIL.md"
+  }
+}

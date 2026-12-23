@@ -1,0 +1,18 @@
+# dsh-free-everyday — the bundle's own patch layer.
+#
+# 本层只插入插件行并给出默认配置；渠道目录、模型清单与刷新策略在宿主代码里。
+- insert:
+    - id: dsh-free-everyday
+      name: dsh-free-everyday
+      config:
+        # Cloudflare 需要 Account ID 才能拼出 OpenAI 兼容端点；空值表示该渠道未接通。
+        # 留空即可：填过一次后由面板写入宿主状态文件（权限 0600），不再回落到这里，
+        # 避免把账号标识提交进仓库。
+        cloudflareAccountId: ''
+        # 出站代理（可选）。留空即自动：环境变量 HTTPS_PROXY > Windows 系统代理 > 直连。
+        # Clash / v2rayN 打开「系统代理」后会自动被读到，无需在此填写。
+        proxyUrl: ''
+        # 宿主侧额度轮询间隔（秒）
+        pollSeconds: 300
+        # 429/错误事件环形缓冲上限
+        maxEvents: 50

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Everyday-free models",
+    "description": "One provider fronting several free-tier gateways (OpenRouter, Gemini, Cloudflare, Zhipu). Each model is tagged with its channel, remaining quota is shown where the provider exposes it, and local call counts cover the rest.",
+    "detail": "docs/DETAIL.md"
+  }
+}
