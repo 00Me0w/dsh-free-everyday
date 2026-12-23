@@ -1,7 +1,6 @@
 {
   "name": "dsh-free-everyday",
   "version": "0.8.3",
-  "private": true,
   "type": "module",
   "description": "Everyday-free model channels for DeepSeek Harness: registers one provider that fronts several free-tier OpenAI-compatible gateways, tags each model with its channel, shows remaining quota, and counts local usage.",
   "author": "猫 · DeepSeek-V4.1-Flash-1017 · DeepSeek-V4-Pro-0813",
